@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+<title id="title">When is preventing a failure worth the extra service?</title><desc id="desc">Average cost for two fixed schedules as the penalty per failure changes.</desc>
+<rect width="1000" height="500" rx="14" fill="#101b24"/>
+<text x="38" y="39" fill="#60daca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="600" text-anchor="start">ENGINEWATCH   /   FLEET   /   COST SENSITIVITY</text>
+<text x="38" y="84" fill="#f3f6f6" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" text-anchor="start">When is preventing a failure worth the extra service?</text>
+<text x="38" y="120" fill="#adc1ca" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start">Same decisions across 512 scenarios. Only the price of a failure changes.</text>
+<text x="84" y="164" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="400" text-anchor="start">MEAN COST PER SCENARIO</text>
+<rect x="84.000" y="414.000" width="680.000" height="1.000" fill="#344854"></rect>
+<text x="68" y="420" fill="#adc1ca" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="end">2</text>
+<rect x="84.000" y="337.000" width="680.000" height="1.000" fill="#344854"></rect>
+<text x="68" y="343" fill="#adc1ca" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="end">3</text>
+<rect x="84.000" y="260.000" width="680.000" height="1.000" fill="#344854"></rect>
+<text x="68" y="266" fill="#adc1ca" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="end">4</text>
+<rect x="84.000" y="183.000" width="680.000" height="1.000" fill="#344854"></rect>
+<text x="68" y="189" fill="#adc1ca" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="end">5</text>
+<text x="84" y="441" fill="#adc1ca" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<text x="220" y="441" fill="#adc1ca" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">4</text>
+<text x="356" y="441" fill="#adc1ca" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">8</text>
+<text x="492" y="441" fill="#adc1ca" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">12</text>
+<text x="628" y="441" fill="#adc1ca" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">16</text>
+<text x="764" y="441" fill="#adc1ca" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="middle">20</text>
+<text x="424" y="478" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="400" text-anchor="middle">COST PER FAILURE</text>
+<path d="M356 180 V414 M476.8699999999999 180 V414" fill="none" stroke="#adc1ca" stroke-dasharray="4 5"/>
+<text x="348" y="201" fill="#f3f6f6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" text-anchor="end">Original cost 8</text>
+<text x="485.87" y="201" fill="#f3f6f6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" text-anchor="start">Tie at 11.555</text>
+<path d="M84 387.7327734375 L764 222.30308593750001" stroke="#ff996b" stroke-width="4" fill="none"/>
+<circle cx="356" cy="321.5608984375" r="6" fill="#ff996b" stroke="#101b24" stroke-width="2"/>
+<text x="779" y="228.303" fill="#ff996b" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="start">Immediate risk</text>
+<path d="M84 318.2222265625 L764 273.10503906250005" stroke="#60daca" stroke-width="4" fill="none"/>
+<circle cx="356" cy="300.1753515625" r="6" fill="#60daca" stroke="#101b24" stroke-width="2"/>
+<text x="779" y="279.105" fill="#60daca" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" text-anchor="start">Learned policy</text>
+<circle cx="476.8699999999999" cy="292.155771484375" r="6" fill="#f3f6f6" stroke="#101b24" stroke-width="2"/>
+</svg>

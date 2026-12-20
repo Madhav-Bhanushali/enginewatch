@@ -1,0 +1,74 @@
+{
+  "cnn_minus_trees_mae": {
+    "cycles": 0.034445475461693784,
+    "paired_bootstrap_95": [
+      -3.2066339238738455,
+      3.4183850270221248
+    ]
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 42,
+    "unit": "test engine"
+  },
+  "full_test": {
+    "n": 100,
+    "cnn": {
+      "mae": 17.843045525550842,
+      "rmse": 28.98426325016382,
+      "nasa_score": 826059.2927057613,
+      "worst_engine_id": 15,
+      "worst_penalty": 621188.8866898195,
+      "worst_penalty_share": 0.7519906769102642
+    },
+    "trees": {
+      "mae": 17.808600050089147,
+      "rmse": 25.329599513105045,
+      "nasa_score": 25166.76263629029,
+      "worst_engine_id": 67,
+      "worst_penalty": 21947.433321692693,
+      "worst_penalty_share": 0.8720801176884251
+    },
+    "age_baseline": {
+      "mae": 31.46765639780218,
+      "rmse": 36.64009158545879,
+      "nasa_score": 7671.939464967657,
+      "worst_engine_id": 89,
+      "worst_penalty": 1036.6038730772552,
+      "worst_penalty_share": 0.13511627376763005
+    }
+  },
+  "near_failure": {
+    "max_actual_rul": 30,
+    "n": 25,
+    "cnn": {
+      "mae": 2.9196267127990723,
+      "rmse": 4.254466345827919,
+      "nasa_score": 10.20587883587175,
+      "worst_engine_id": 37,
+      "worst_penalty": 2.2190714270788536,
+      "worst_penalty_share": 0.2174307046718244
+    },
+    "trees": {
+      "mae": 5.759710334039879,
+      "rmse": 7.638471546715811,
+      "nasa_score": 23.68200135446148,
+      "worst_engine_id": 52,
+      "worst_penalty": 5.558250618925083,
+      "worst_penalty_share": 0.23470358504468025
+    },
+    "age_baseline": {
+      "mae": 38.48042544053621,
+      "rmse": 40.86812224532779,
+      "nasa_score": 2997.554146378358,
+      "worst_engine_id": 41,
+      "worst_penalty": 683.9414316276872,
+      "worst_penalty_share": 0.22816649782757872
+    }
+  },
+  "verified_sha256": {
+    "train": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+    "test": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+    "RUL": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+  }
+}

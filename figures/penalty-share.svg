@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 422" role="img" aria-labelledby="title desc">
+<title id="title">How much of the penalty came from one engine?</title><desc id="desc">The orange section shows the largest individual contribution to each forecast&#x27;s own total.</desc>
+<rect width="1000" height="422" rx="14" fill="#101b24"/>
+<text x="38" y="39" fill="#60daca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="600" text-anchor="start">ENGINEWATCH   /   01   /   ORIGINAL BENCHMARK</text>
+<text x="38" y="84" fill="#f3f6f6" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" text-anchor="start">How much of the penalty came from one engine?</text>
+<text x="38" y="120" fill="#adc1ca" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start">Each bar represents 100% of one model’s PHM08 penalty. Smaller totals are better.</text>
+<text x="38" y="165" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="400" text-anchor="start">FORECAST</text>
+<text x="252" y="165" fill="#ff996b" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="400" text-anchor="start">WORST ENGINE</text>
+<text x="739" y="165" fill="#60daca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="400" text-anchor="end">OTHER 99</text>
+<text x="960" y="165" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="14" font-weight="400" text-anchor="end">TOTAL PENALTY</text>
+<text x="38" y="212" fill="#f3f6f6" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" text-anchor="start">Age only</text>
+<text x="38" y="234" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="16" font-weight="400" text-anchor="start">Engine 89</text>
+<rect x="252.000" y="197.000" width="487.000" height="24.000" fill="#60daca"></rect>
+<rect x="252.000" y="197.000" width="65.802" height="24.000" fill="#ff996b"><title>Engine 89 contributed 13.5%</title></rect>
+<rect x="316.802" y="197.000" width="2.000" height="24.000" fill="#101b24"></rect>
+<text x="756" y="216" fill="#ff996b" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="18" font-weight="600" text-anchor="start">13.5%</text>
+<text x="960" y="216" fill="#f3f6f6" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="20" font-weight="600" text-anchor="end">7,672</text>
+<text x="38" y="285" fill="#f3f6f6" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" text-anchor="start">Boosted trees</text>
+<text x="38" y="307" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="16" font-weight="400" text-anchor="start">Engine 67</text>
+<rect x="252.000" y="270.000" width="487.000" height="24.000" fill="#60daca"></rect>
+<rect x="252.000" y="270.000" width="424.703" height="24.000" fill="#ff996b"><title>Engine 67 contributed 87.2%</title></rect>
+<rect x="675.703" y="270.000" width="2.000" height="24.000" fill="#101b24"></rect>
+<text x="756" y="289" fill="#ff996b" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="18" font-weight="600" text-anchor="start">87.2%</text>
+<text x="960" y="289" fill="#f3f6f6" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="20" font-weight="600" text-anchor="end">25,167</text>
+<text x="38" y="358" fill="#f3f6f6" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" text-anchor="start">Temporal CNN</text>
+<text x="38" y="380" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="16" font-weight="400" text-anchor="start">Engine 15</text>
+<rect x="252.000" y="343.000" width="487.000" height="24.000" fill="#60daca"></rect>
+<rect x="252.000" y="343.000" width="366.219" height="24.000" fill="#ff996b"><title>Engine 15 contributed 75.2%</title></rect>
+<rect x="617.219" y="343.000" width="2.000" height="24.000" fill="#101b24"></rect>
+<text x="756" y="362" fill="#ff996b" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="18" font-weight="600" text-anchor="start">75.2%</text>
+<text x="960" y="362" fill="#f3f6f6" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="20" font-weight="600" text-anchor="end">826,059</text>
+</svg>

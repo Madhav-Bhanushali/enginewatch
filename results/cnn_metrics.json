@@ -1,0 +1,27 @@
+{
+  "gpu": "Tesla T4",
+  "seeds": [
+    17,
+    29,
+    61
+  ],
+  "epochs": 32,
+  "n_train_engines": 75,
+  "n_calibration": 25,
+  "n_test": 100,
+  "train_windows": 13297,
+  "mae": 17.843045525550842,
+  "rmse": 28.98426325016382,
+  "radius": 66.84352111816406,
+  "coverage": 0.96,
+  "seed_mae": [
+    19.34884910583496,
+    20.2209507894516,
+    18.760475029945372
+  ],
+  "hashes": {
+    "train": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+    "test": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+    "RUL": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+  }
+}

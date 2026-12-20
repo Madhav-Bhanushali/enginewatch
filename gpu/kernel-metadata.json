@@ -1,0 +1,13 @@
+{
+  "id": "YOUR_KAGGLE_USERNAME/enginewatch-temporal-fd001",
+  "title": "EngineWatch Temporal FD001",
+  "code_file": "temporal.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": ["palbha/cmapss-jet-engine-simulated-data"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

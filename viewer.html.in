@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EngineWatch · Forecast audit</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101b24;color:#f3f6f6;font:15px/1.45 system-ui,sans-serif;--muted:#a4b8c3;--cool:#60daca;--hot:#ff996b;--line:#334552}
+main{max-width:1190px;margin:auto;padding:0 34px 36px}header,.row,nav,.legend{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{padding:20px 0;border-bottom:1px solid var(--line)}.brand{font-size:20px;font-weight:720;letter-spacing:-.6px;display:flex;align-items:center;gap:11px}
+small,.eyebrow,dt,.tag{font:12px/1.5 ui-monospace,Consolas,monospace;letter-spacing:1px;color:var(--muted);text-transform:uppercase}
+h1{font-size:clamp(32px,4.2vw,57px);line-height:1.07;letter-spacing:-.05em;margin:28px 0 10px;font-weight:630}h2{font-size:19px;margin:0;letter-spacing:-.45px}p{color:var(--muted);margin:7px 0 16px;max-width:82ch}b{color:white}nav{margin:24px 0 19px}.tabs{display:flex;background:#0c151c;border:1px solid var(--line);border-radius:8px;padding:4px;gap:3px;max-width:100%}
+button,select{font:600 14px system-ui;color:#dce8ec;background:#213340;border:1px solid #465c6a;padding:9px 14px;border-radius:5px;cursor:pointer}button:hover,select:hover{border-color:#8bd7d0}button:focus-visible,select:focus-visible{outline:3px solid #ffca72;outline-offset:2px}
+.tabs button{background:none;border:0;color:var(--muted)}.tabs button[aria-pressed=true]{background:var(--cool);color:#082731}select{max-width:100%}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:10px;margin:0 0 18px;background:#162530}
+.metrics div{padding:16px 22px}.metrics div+div{border-left:1px solid var(--line)}dd{margin:4px 0 0;font:500 34px/1.1 ui-monospace,Consolas,monospace;letter-spacing:-1.5px}.unit{color:var(--muted);font-size:13px;letter-spacing:0}
+.grid{display:grid;grid-template-columns:minmax(0,1.94fr) minmax(290px,1fr);gap:18px}.panel{border:1px solid var(--line);border-radius:10px;padding:22px;background:#162530;min-width:0}.chart{width:100%;display:block}.legend{justify-content:flex-start;font-size:13px;gap:18px;color:#c6d4dc}.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}.hot{color:var(--hot)}.cool{color:var(--cool)}#dots circle{cursor:pointer}#dots circle:hover{stroke:white;stroke-width:2}
+.pair{display:flex;align-items:baseline;gap:12px}.big{font-size:38px;font-weight:560;letter-spacing:-1.8px}.bar{background:#293c49;height:8px;border-radius:4px;overflow:hidden;margin:7px 0 15px}.bar i{height:100%;display:block;background:#9dadbc}.sub{border-top:1px solid var(--line);margin-top:16px;padding-top:15px;font-size:14px;color:#c0cfd6}.sub strong{color:white}#explain{min-height:64px}.link{color:var(--cool);font-size:13px;background:none;padding:0;border:0}.note{margin-top:22px}footer{margin-top:26px;color:var(--muted);font-size:13px}a{color:var(--cool)}
+@media(max-width:830px){main{padding:0 16px 25px}.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.metrics div{padding:14px}.metrics div:nth-child(3){border-left:0}.metrics div:nth-child(n+3){border-top:1px solid var(--line)}.panel{padding:16px}dd{font-size:27px}.tabs button{font-size:13px;padding:9px}.eyebrow,dt{font-size:11px}.legend{gap:10px}header small{font-size:10px}.chart{margin:12px 0}.row select{padding:7px}}
+@media(max-width:540px){#plot text{font-size:24px}#plot{margin:9px 0 10px}.panel{padding:13px}.tabs button{padding:9px 6px;font-size:12px}}
+</style>
+<main>
+<header><div class="brand"><svg width="34" height="34" viewBox="-18 -18 36 36" id="rotor" aria-hidden="true"></svg>EngineWatch</div><small>NASA C-MAPSS &nbsp; / &nbsp; FD001</small></header>
+<h1>When does a forecast fail?</h1>
+<p>Two models miss by about 18 cycles on average. Their worst mistakes look very different. Inspect the last forecast for each simulated turbofan and see what a late prediction costs.</p>
+<nav><div class="tabs" aria-label="Forecast model"><button data-m="0">Boosted trees</button><button data-m="1">Temporal CNN</button><button data-m="2">Age only</button></div>
+<select id="scope" aria-label="Engine subset"><option value="all">All 100 engines</option><option value="near">≤ 30 cycles left · 25 engines</option><option value="far">Over 30 cycles left · 75 engines</option></select></nav>
+<dl class="metrics" aria-live="polite"><div><dt>Mean absolute error</dt><dd id="mae"></dd></div><div><dt>Root mean square error</dt><dd id="rmse"></dd></div><div><dt>PHM08 penalty</dt><dd id="penalty" class="hot"></dd></div><div><dt>Predicted too late</dt><dd id="late"></dd></div></dl>
+<div class="grid"><section class="panel"><div class="row"><h2>Predicted vs. actual life</h2><span class="eyebrow">Cycles remaining</span></div>
+<svg class="chart" id="plot" viewBox="-24 0 700 375" role="img" aria-label="Forecast scatterplot. Select an engine below or click a point."></svg>
+<div class="legend"><span><i style="background:var(--hot)"></i>Overestimate</span><span><i style="background:var(--cool)"></i>Underestimate</span><span>┄ &nbsp;Perfect prediction</span></div>
+</section>
+<aside class="panel"><div class="row"><select id="engine" aria-label="Inspect engine"></select><button class="link" id="worst">Largest penalty ↗</button></div>
+<div class="pair"><span id="miss" class="big"></span><span id="direction"></span></div><p id="observed"></p>
+<div class="row"><span>Predicted life</span><b id="pred"></b></div><div class="bar"><i id="pb"></i></div>
+<div class="row"><span>Actual life</span><b id="actual"></b></div><div class="bar"><i id="ab"></i></div>
+<div class="sub" id="interval"></div><div class="sub" id="explain"></div></aside></div>
+<section class="note"><h2>Why the score can flip</h2><p>The PHM08 penalty grows exponentially with error. An overestimate of 100 cycles costs about 22,025 points. An underestimate of the same size costs about 2,190. Lower is better. The score is a sum, so compare models on the same engines.</p>
+<details><summary>Experiment design and limits</summary><p>We fit on 75 engines, calibrated nominal 90% intervals on 25 separate engines, and evaluated on 100 held-out, truncated trajectories. Both learned models use cycle number and 14 sensors. Trees use rolling summaries. The CNN averages three networks trained on 30-cycle windows on a Kaggle Tesla T4. Intervals use the 24th smallest absolute calibration error. The age baseline uses only observed age and training lifetimes.</p><p>The ≤30-cycle subset uses ground truth available after evaluation. It cannot identify engines in advance. This experiment uses one simulated condition and one fault mode. It does not validate maintenance decisions for aircraft.</p></details></section>
+<footer>EngineWatch &nbsp; / &nbsp; Reproducible benchmark &nbsp; · &nbsp; <a href="https://github.com/Madhav-Bhanushali/enginewatch">Code and data sources ↗</a></footer></main>
+<script>
+const rows=__RECORDS__;
+for(const r of rows) r[4]=Math.fround(r[4]);
+const $=id=>document.getElementById(id), text=(id,v)=>$(id).textContent=v, num=x=>x.toLocaleString('en-US',{maximumFractionDigits:0});
+let m=0,active,group,largest,total;
+$('rotor').innerHTML=Array.from({length:12},(_,i)=>'<path transform="rotate('+i*30+')" fill="#60daca" d="M1 4Q8 5 12 11L6 15Q7 8 1 4Z"/>').join('')+'<circle r="3" fill="#60daca"/>';
+const err=r=>r[3+m]-r[2], cost=r=>Math.expm1(Math.max(err(r)/10,-err(r)/13));
+const unit=' <span class="unit">cycles</span>';
+function load(){
+ group=rows.filter(r=>$('scope').value==='all'||($('scope').value==='near'?r[2]<=30:r[2]>30));
+ const mean=f=>group.reduce((s,r)=>s+f(r),0)/group.length;
+ total=group.reduce((s,r)=>s+cost(r),0);
+ largest=group.reduce((a,b)=>cost(a)>cost(b)?a:b);
+ $('mae').innerHTML=mean(r=>Math.abs(err(r))).toFixed(2)+unit;
+ $('rmse').innerHTML=Math.sqrt(mean(r=>err(r)**2)).toFixed(2)+unit;
+ text('penalty',num(total)); $('late').innerHTML=group.filter(r=>err(r)>0).length+' <span class="unit">/ '+group.length+'</span>';
+ document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===m));
+ $('engine').innerHTML=group.map(r=>'<option value="'+r[0]+'">Engine '+String(r[0]).padStart(3,'0')+'</option>').join('');
+ inspect(largest[0]);
+}
+function inspect(id){
+ active=group.find(r=>r[0]===id); $('engine').value=id;
+ const r=active, error=err(r), color=error>0?'#ff996b':'#60daca';
+ text('miss',Math.abs(error).toFixed(1)); $('miss').style.color=color;text('direction',error>0?'cycles too late':error<0?'cycles too early':'exact forecast');
+ text('observed','Last observation at cycle '+r[1]+'.'); text('pred',r[3+m].toFixed(1));text('actual',r[2]);
+ $('pb').style.width=(100*r[3+m]/Math.max(r[2],r[3+m],1))+'%'; $('pb').style.background=color;
+ $('ab').style.width=(100*r[2]/Math.max(r[2],r[3+m],1))+'%';
+ $('interval').innerHTML=m===2?'The age-only baseline has no calibrated interval.':'90% interval &nbsp; <strong>'+r[6+2*m].toFixed(1)+' – '+r[7+2*m].toFixed(1)+'</strong><br>'+(r[2]>=r[6+2*m]&&r[2]<=r[7+2*m]?'Includes':'Misses')+' the actual remaining life.';
+ $('explain').innerHTML='<strong>'+(cost(r)>0&&cost(r)<.01?'&lt;0.01':cost(r).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}))+' penalty points</strong><br>'+(100*cost(r)/total).toFixed(2)+'% of this group’s total penalty.';
+ const lim=Math.ceil(Math.max(...group.flatMap(r=>[r[2],r[3+m]]))/4/5)*20;
+ const x=v=>57+v/lim*580,y=v=>296-v/lim*270;
+ let s='<g font-size="14" fill="#a4b8c3">';
+ for(let i=0;i<=4;i++){const v=lim*i/4;s+='<path d="M57 '+y(v)+'H637 M'+x(v)+' 26V296" stroke="#30444f"/><text x="'+x(v)+'" y="325" text-anchor="middle">'+v+'</text><text x="45" y="'+(y(v)+5)+'" text-anchor="end">'+v+'</text>'}
+ s+='<text x="347" y="361" text-anchor="middle">Actual</text><text transform="translate(-8,160) rotate(-90)" text-anchor="middle">Predicted</text></g><path d="M57 296L637 26" stroke="#b2c1cc" stroke-dasharray="5 6"/><g id="dots">';
+ for(const a of group){s+='<circle data-id="'+a[0]+'" cx="'+x(a[2])+'" cy="'+y(a[3+m])+'" r="4.8" fill="'+(err(a)>0?'#ff996b':'#60daca')+'" fill-opacity=".83"><title>Engine '+a[0]+' · '+a[3+m].toFixed(1)+' predicted / '+a[2]+' actual</title></circle>'}
+ s+='</g><circle cx="'+x(r[2])+'" cy="'+y(r[3+m])+'" r="9" fill="none" stroke="white" stroke-width="2" pointer-events="none"/>';
+ $('plot').innerHTML=s;
+}
+$('scope').onchange=load; $('engine').onchange=e=>inspect(+e.target.value);$('worst').onclick=()=>inspect(largest[0]);
+$('plot').onclick=e=>{if(e.target.dataset.id)inspect(+e.target.dataset.id)};
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{m=+b.dataset.m;load()});load();
+</script></html>

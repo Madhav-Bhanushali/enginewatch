@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 489" role="img" aria-labelledby="title desc">
+<title id="title">Which engines benefited from the weighted loss?</title><desc id="desc">Absolute error fell for 43 engines and rose for 57. Bars show changes in cycles.</desc>
+<rect width="1000" height="489" rx="14" fill="#101b24"/>
+<text x="38" y="39" fill="#60daca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="600" text-anchor="start">ENGINEWATCH   /   02   /   PAIRED LOSS STUDY</text>
+<text x="38" y="84" fill="#f3f6f6" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" text-anchor="start">Which engines benefited from the weighted loss?</text>
+<text x="38" y="120" fill="#adc1ca" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start">One bar per engine, sorted by change in absolute error. Down means a closer forecast.</text>
+<text x="82" y="168" fill="#60daca" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start">43 closer</text>
+<text x="960" y="168" fill="#ff996b" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="end">57 farther away</text>
+<rect x="82.000" y="205.000" width="878.000" height="1.000" fill="#344854"></rect>
+<text x="66" y="210" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="400" text-anchor="end">20</text>
+<rect x="82.000" y="253.000" width="878.000" height="1.500" fill="#adc1ca"></rect>
+<text x="66" y="258" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="400" text-anchor="end">0</text>
+<rect x="82.000" y="301.000" width="878.000" height="1.000" fill="#344854"></rect>
+<text x="66" y="306" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="400" text-anchor="end">−20</text>
+<rect x="82.000" y="349.000" width="878.000" height="1.000" fill="#344854"></rect>
+<text x="66" y="354" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="400" text-anchor="end">−40</text>
+<rect x="82.000" y="397.000" width="878.000" height="1.000" fill="#344854"></rect>
+<text x="66" y="402" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="400" text-anchor="end">−60</text>
+<rect x="82.000" y="445.000" width="878.000" height="1.000" fill="#344854"></rect>
+<text x="66" y="450" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="400" text-anchor="end">−80</text>
+<rect x="83.000" y="253.000" width="6.780" height="179.390" fill="#60daca"><title>Engine 15 · -74.75 cycles</title></rect>
+<rect x="91.780" y="253.000" width="6.780" height="145.364" fill="#60daca"><title>Engine 83 · -60.57 cycles</title></rect>
+<rect x="100.560" y="253.000" width="6.780" height="99.769" fill="#60daca"><title>Engine 73 · -41.57 cycles</title></rect>
+<rect x="109.340" y="253.000" width="6.780" height="49.397" fill="#60daca"><title>Engine 14 · -20.58 cycles</title></rect>
+<rect x="118.120" y="253.000" width="6.780" height="46.289" fill="#60daca"><title>Engine 23 · -19.29 cycles</title></rect>
+<rect x="126.900" y="253.000" width="6.780" height="34.631" fill="#60daca"><title>Engine 19 · -14.43 cycles</title></rect>
+<rect x="135.680" y="253.000" width="6.780" height="34.016" fill="#60daca"><title>Engine 7 · -14.17 cycles</title></rect>
+<rect x="144.460" y="253.000" width="6.780" height="33.978" fill="#60daca"><title>Engine 80 · -14.16 cycles</title></rect>
+<rect x="153.240" y="253.000" width="6.780" height="26.706" fill="#60daca"><title>Engine 51 · -11.13 cycles</title></rect>
+<rect x="162.020" y="253.000" width="6.780" height="26.441" fill="#60daca"><title>Engine 67 · -11.02 cycles</title></rect>
+<rect x="170.800" y="253.000" width="6.780" height="22.774" fill="#60daca"><title>Engine 29 · -9.49 cycles</title></rect>
+<rect x="179.580" y="253.000" width="6.780" height="19.873" fill="#60daca"><title>Engine 9 · -8.28 cycles</title></rect>
+<rect x="188.360" y="253.000" width="6.780" height="18.673" fill="#60daca"><title>Engine 85 · -7.78 cycles</title></rect>
+<rect x="197.140" y="253.000" width="6.780" height="18.373" fill="#60daca"><title>Engine 18 · -7.66 cycles</title></rect>
+<rect x="205.920" y="253.000" width="6.780" height="17.884" fill="#60daca"><title>Engine 30 · -7.45 cycles</title></rect>
+<rect x="214.700" y="253.000" width="6.780" height="17.503" fill="#60daca"><title>Engine 74 · -7.29 cycles</title></rect>
+<rect x="223.480" y="253.000" width="6.780" height="17.188" fill="#60daca"><title>Engine 72 · -7.16 cycles</title></rect>
+<rect x="232.260" y="253.000" width="6.780" height="16.442" fill="#60daca"><title>Engine 13 · -6.85 cycles</title></rect>
+<rect x="241.040" y="253.000" width="6.780" height="14.856" fill="#60daca"><title>Engine 89 · -6.19 cycles</title></rect>
+<rect x="249.820" y="253.000" width="6.780" height="14.305" fill="#60daca"><title>Engine 65 · -5.96 cycles</title></rect>
+<rect x="258.600" y="253.000" width="6.780" height="12.913" fill="#60daca"><title>Engine 37 · -5.38 cycles</title></rect>
+<rect x="267.380" y="253.000" width="6.780" height="11.782" fill="#60daca"><title>Engine 33 · -4.91 cycles</title></rect>
+<rect x="276.160" y="253.000" width="6.780" height="9.644" fill="#60daca"><title>Engine 97 · -4.02 cycles</title></rect>
+<rect x="284.940" y="253.000" width="6.780" height="9.554" fill="#60daca"><title>Engine 38 · -3.98 cycles</title></rect>
+<rect x="293.720" y="253.000" width="6.780" height="7.079" fill="#60daca"><title>Engine 55 · -2.95 cycles</title></rect>
+<rect x="302.500" y="253.000" width="6.780" height="6.689" fill="#60daca"><title>Engine 62 · -2.79 cycles</title></rect>
+<rect x="311.280" y="253.000" width="6.780" height="6.229" fill="#60daca"><title>Engine 98 · -2.60 cycles</title></rect>
+<rect x="320.060" y="253.000" width="6.780" height="6.062" fill="#60daca"><title>Engine 41 · -2.53 cycles</title></rect>
+<rect x="328.840" y="253.000" width="6.780" height="5.723" fill="#60daca"><title>Engine 8 · -2.38 cycles</title></rect>
+<rect x="337.620" y="253.000" width="6.780" height="5.137" fill="#60daca"><title>Engine 5 · -2.14 cycles</title></rect>
+<rect x="346.400" y="253.000" width="6.780" height="4.907" fill="#60daca"><title>Engine 36 · -2.04 cycles</title></rect>
+<rect x="355.180" y="253.000" width="6.780" height="3.943" fill="#60daca"><title>Engine 69 · -1.64 cycles</title></rect>
+<rect x="363.960" y="253.000" width="6.780" height="3.695" fill="#60daca"><title>Engine 53 · -1.54 cycles</title></rect>
+<rect x="372.740" y="253.000" width="6.780" height="2.902" fill="#60daca"><title>Engine 42 · -1.21 cycles</title></rect>
+<rect x="381.520" y="253.000" width="6.780" height="2.823" fill="#60daca"><title>Engine 52 · -1.18 cycles</title></rect>
+<rect x="390.300" y="253.000" width="6.780" height="2.301" fill="#60daca"><title>Engine 100 · -0.96 cycles</title></rect>
+<rect x="399.080" y="253.000" width="6.780" height="1.665" fill="#60daca"><title>Engine 22 · -0.69 cycles</title></rect>
+<rect x="407.860" y="253.000" width="6.780" height="1.427" fill="#60daca"><title>Engine 10 · -0.59 cycles</title></rect>
+<rect x="416.640" y="253.000" width="6.780" height="0.990" fill="#60daca"><title>Engine 24 · -0.41 cycles</title></rect>
+<rect x="425.420" y="253.000" width="6.780" height="0.945" fill="#60daca"><title>Engine 56 · -0.39 cycles</title></rect>
+<rect x="434.200" y="253.000" width="6.780" height="0.856" fill="#60daca"><title>Engine 82 · -0.36 cycles</title></rect>
+<rect x="442.980" y="253.000" width="6.780" height="0.554" fill="#60daca"><title>Engine 63 · -0.23 cycles</title></rect>
+<rect x="451.760" y="253.000" width="6.780" height="0.154" fill="#60daca"><title>Engine 28 · -0.06 cycles</title></rect>
+<rect x="460.540" y="252.932" width="6.780" height="0.068" fill="#ff996b"><title>Engine 81 · +0.03 cycles</title></rect>
+<rect x="469.320" y="252.404" width="6.780" height="0.596" fill="#ff996b"><title>Engine 58 · +0.25 cycles</title></rect>
+<rect x="478.100" y="252.350" width="6.780" height="0.650" fill="#ff996b"><title>Engine 68 · +0.27 cycles</title></rect>
+<rect x="486.880" y="252.322" width="6.780" height="0.678" fill="#ff996b"><title>Engine 43 · +0.28 cycles</title></rect>
+<rect x="495.660" y="252.265" width="6.780" height="0.735" fill="#ff996b"><title>Engine 17 · +0.31 cycles</title></rect>
+<rect x="504.440" y="252.240" width="6.780" height="0.760" fill="#ff996b"><title>Engine 64 · +0.32 cycles</title></rect>
+<rect x="513.220" y="252.233" width="6.780" height="0.767" fill="#ff996b"><title>Engine 92 · +0.32 cycles</title></rect>
+<rect x="522.000" y="252.091" width="6.780" height="0.909" fill="#ff996b"><title>Engine 61 · +0.38 cycles</title></rect>
+<rect x="530.780" y="252.031" width="6.780" height="0.969" fill="#ff996b"><title>Engine 90 · +0.40 cycles</title></rect>
+<rect x="539.560" y="251.991" width="6.780" height="1.009" fill="#ff996b"><title>Engine 32 · +0.42 cycles</title></rect>
+<rect x="548.340" y="251.917" width="6.780" height="1.083" fill="#ff996b"><title>Engine 77 · +0.45 cycles</title></rect>
+<rect x="557.120" y="251.839" width="6.780" height="1.161" fill="#ff996b"><title>Engine 34 · +0.48 cycles</title></rect>
+<rect x="565.900" y="251.822" width="6.780" height="1.178" fill="#ff996b"><title>Engine 31 · +0.49 cycles</title></rect>
+<rect x="574.680" y="251.131" width="6.780" height="1.869" fill="#ff996b"><title>Engine 49 · +0.78 cycles</title></rect>
+<rect x="583.460" y="250.994" width="6.780" height="2.006" fill="#ff996b"><title>Engine 40 · +0.84 cycles</title></rect>
+<rect x="592.240" y="250.969" width="6.780" height="2.031" fill="#ff996b"><title>Engine 20 · +0.85 cycles</title></rect>
+<rect x="601.020" y="250.655" width="6.780" height="2.345" fill="#ff996b"><title>Engine 4 · +0.98 cycles</title></rect>
+<rect x="609.800" y="250.330" width="6.780" height="2.670" fill="#ff996b"><title>Engine 16 · +1.11 cycles</title></rect>
+<rect x="618.580" y="249.968" width="6.780" height="3.032" fill="#ff996b"><title>Engine 35 · +1.26 cycles</title></rect>
+<rect x="627.360" y="249.228" width="6.780" height="3.772" fill="#ff996b"><title>Engine 26 · +1.57 cycles</title></rect>
+<rect x="636.140" y="249.089" width="6.780" height="3.911" fill="#ff996b"><title>Engine 6 · +1.63 cycles</title></rect>
+<rect x="644.920" y="248.375" width="6.780" height="4.625" fill="#ff996b"><title>Engine 91 · +1.93 cycles</title></rect>
+<rect x="653.700" y="248.212" width="6.780" height="4.788" fill="#ff996b"><title>Engine 88 · +2.00 cycles</title></rect>
+<rect x="662.480" y="247.799" width="6.780" height="5.201" fill="#ff996b"><title>Engine 93 · +2.17 cycles</title></rect>
+<rect x="671.260" y="246.926" width="6.780" height="6.074" fill="#ff996b"><title>Engine 66 · +2.53 cycles</title></rect>
+<rect x="680.040" y="246.807" width="6.780" height="6.193" fill="#ff996b"><title>Engine 76 · +2.58 cycles</title></rect>
+<rect x="688.820" y="246.736" width="6.780" height="6.264" fill="#ff996b"><title>Engine 25 · +2.61 cycles</title></rect>
+<rect x="697.600" y="246.108" width="6.780" height="6.892" fill="#ff996b"><title>Engine 46 · +2.87 cycles</title></rect>
+<rect x="706.380" y="246.029" width="6.780" height="6.971" fill="#ff996b"><title>Engine 44 · +2.90 cycles</title></rect>
+<rect x="715.160" y="245.710" width="6.780" height="7.290" fill="#ff996b"><title>Engine 57 · +3.04 cycles</title></rect>
+<rect x="723.940" y="245.152" width="6.780" height="7.848" fill="#ff996b"><title>Engine 86 · +3.27 cycles</title></rect>
+<rect x="732.720" y="244.663" width="6.780" height="8.337" fill="#ff996b"><title>Engine 84 · +3.47 cycles</title></rect>
+<rect x="741.500" y="244.496" width="6.780" height="8.504" fill="#ff996b"><title>Engine 99 · +3.54 cycles</title></rect>
+<rect x="750.280" y="242.833" width="6.780" height="10.167" fill="#ff996b"><title>Engine 94 · +4.24 cycles</title></rect>
+<rect x="759.060" y="242.104" width="6.780" height="10.896" fill="#ff996b"><title>Engine 70 · +4.54 cycles</title></rect>
+<rect x="767.840" y="241.755" width="6.780" height="11.245" fill="#ff996b"><title>Engine 3 · +4.69 cycles</title></rect>
+<rect x="776.620" y="241.454" width="6.780" height="11.546" fill="#ff996b"><title>Engine 60 · +4.81 cycles</title></rect>
+<rect x="785.400" y="238.966" width="6.780" height="14.034" fill="#ff996b"><title>Engine 95 · +5.85 cycles</title></rect>
+<rect x="794.180" y="236.869" width="6.780" height="16.131" fill="#ff996b"><title>Engine 1 · +6.72 cycles</title></rect>
+<rect x="802.960" y="236.826" width="6.780" height="16.174" fill="#ff996b"><title>Engine 87 · +6.74 cycles</title></rect>
+<rect x="811.740" y="236.600" width="6.780" height="16.400" fill="#ff996b"><title>Engine 21 · +6.83 cycles</title></rect>
+<rect x="820.520" y="233.089" width="6.780" height="19.911" fill="#ff996b"><title>Engine 79 · +8.30 cycles</title></rect>
+<rect x="829.300" y="232.774" width="6.780" height="20.226" fill="#ff996b"><title>Engine 75 · +8.43 cycles</title></rect>
+<rect x="838.080" y="230.546" width="6.780" height="22.454" fill="#ff996b"><title>Engine 45 · +9.36 cycles</title></rect>
+<rect x="846.860" y="227.469" width="6.780" height="25.531" fill="#ff996b"><title>Engine 54 · +10.64 cycles</title></rect>
+<rect x="855.640" y="227.211" width="6.780" height="25.789" fill="#ff996b"><title>Engine 11 · +10.75 cycles</title></rect>
+<rect x="864.420" y="226.892" width="6.780" height="26.108" fill="#ff996b"><title>Engine 39 · +10.88 cycles</title></rect>
+<rect x="873.200" y="223.507" width="6.780" height="29.493" fill="#ff996b"><title>Engine 48 · +12.29 cycles</title></rect>
+<rect x="881.980" y="222.745" width="6.780" height="30.255" fill="#ff996b"><title>Engine 2 · +12.61 cycles</title></rect>
+<rect x="890.760" y="222.368" width="6.780" height="30.632" fill="#ff996b"><title>Engine 50 · +12.76 cycles</title></rect>
+<rect x="899.540" y="222.257" width="6.780" height="30.743" fill="#ff996b"><title>Engine 59 · +12.81 cycles</title></rect>
+<rect x="908.320" y="220.255" width="6.780" height="32.745" fill="#ff996b"><title>Engine 71 · +13.64 cycles</title></rect>
+<rect x="917.100" y="217.520" width="6.780" height="35.480" fill="#ff996b"><title>Engine 27 · +14.78 cycles</title></rect>
+<rect x="925.880" y="214.485" width="6.780" height="38.515" fill="#ff996b"><title>Engine 78 · +16.05 cycles</title></rect>
+<rect x="934.660" y="213.587" width="6.780" height="39.413" fill="#ff996b"><title>Engine 12 · +16.42 cycles</title></rect>
+<rect x="943.440" y="205.752" width="6.780" height="47.248" fill="#ff996b"><title>Engine 47 · +19.69 cycles</title></rect>
+<rect x="952.220" y="197.637" width="6.780" height="55.363" fill="#ff996b"><title>Engine 96 · +23.07 cycles</title></rect>
+<text x="110" y="424" fill="#60daca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="16" font-weight="600" text-anchor="start">Engine 15   −74.7 cycles</text>
+<text x="938" y="197" fill="#ff996b" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="16" font-weight="600" text-anchor="end">Engine 96   +23.1 cycles</text>
+<text x="960" y="473" fill="#adc1ca" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="13" font-weight="400" text-anchor="end">ABSOLUTE ERROR IN CYCLES   /   WEIGHTED MINUS REFERENCE</text>
+</svg>
